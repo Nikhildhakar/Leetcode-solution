@@ -4,20 +4,24 @@
 ## Array
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Nikhildhakar/Leetcode-solution/tree/master/1202-smallest-string-with-swaps) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Nikhildhakar/Leetcode-solution/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Nikhildhakar/Leetcode-solution/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3934-smallest-unique-subarray](https://github.com/Nikhildhakar/Leetcode-solution/tree/master/3934-smallest-unique-subarray) |
 ## Depth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Nikhildhakar/Leetcode-solution/tree/master/1202-smallest-string-with-swaps) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Nikhildhakar/Leetcode-solution/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Nikhildhakar/Leetcode-solution/tree/master/1202-smallest-string-with-swaps) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Nikhildhakar/Leetcode-solution/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Nikhildhakar/Leetcode-solution/tree/master/1202-smallest-string-with-swaps) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Nikhildhakar/Leetcode-solution/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Matrix
 |  |
@@ -35,6 +39,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Nikhildhakar/Leetcode-solution/tree/master/1202-smallest-string-with-swaps) |
 | [3934-smallest-unique-subarray](https://github.com/Nikhildhakar/Leetcode-solution/tree/master/3934-smallest-unique-subarray) |
 ## Binary Search
 |  |
@@ -86,4 +91,12 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Nikhildhakar/Leetcode-solution/tree/master/1201-ugly-number-iii) |
+## String
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Nikhildhakar/Leetcode-solution/tree/master/1202-smallest-string-with-swaps) |
+## Sorting
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Nikhildhakar/Leetcode-solution/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
