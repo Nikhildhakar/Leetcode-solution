@@ -7,6 +7,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/Nikhildhakar/Leetcode-solution/tree/master/1202-smallest-string-with-swaps) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Nikhildhakar/Leetcode-solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Nikhildhakar/Leetcode-solution/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Nikhildhakar/Leetcode-solution/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Nikhildhakar/Leetcode-solution/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3934-smallest-unique-subarray](https://github.com/Nikhildhakar/Leetcode-solution/tree/master/3934-smallest-unique-subarray) |
 ## Depth-First Search
@@ -36,6 +37,7 @@
 |  |
 | ------- |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Nikhildhakar/Leetcode-solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Nikhildhakar/Leetcode-solution/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Nikhildhakar/Leetcode-solution/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Bit Manipulation
 |  |
